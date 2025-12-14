@@ -1,0 +1,35 @@
+# Sensitive Configuration Files
+config/email_config.php
+.env
+.env.local
+.env.*.local
+
+# Vendor and Dependencies
+vendor/
+composer.lock
+
+# IDE and Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs and Temporary Files
+*.log
+logs/
+tmp/
+temp/
+
+# Session and Cache Files
+.session/
+cache/
+.cache/
+
+# OS Files
+Thumbs.db
+.DS_Store
+
+# History Files
+.history/
